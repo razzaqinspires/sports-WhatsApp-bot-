@@ -1,0 +1,41 @@
+{
+  "name": "project-6g-bot",
+  "version": "1.0.0",
+  "description": "A high-performance WhatsApp bot with a modular architecture.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js | pino-pretty",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "whatsapp-bot",
+    "baileys",
+    "nodejs",
+    "performance"
+  ],
+  "author": "Anda",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@whiskeysockets/baileys": "^7.0.0-rc.2",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "lru-cache": "^11.2.1",
+    "midtrans-client": "^1.4.3",
+    "node-cron": "^4.2.1",
+    "pino": "^9.2.0",
+    "qrcode-terminal": "^0.12.0",
+    "tar": "^7.4.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.5.0",
+    "eslint": "^9.5.0",
+    "globals": "^15.6.0",
+    "pino-pretty": "^11.2.1",
+    "prettier": "^3.3.2"
+  }
+}

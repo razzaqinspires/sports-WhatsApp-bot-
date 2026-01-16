@@ -1,0 +1,10 @@
+# File: .gitignore
+
+# Abaikan folder dependensi
+node_modules
+
+# Abaikan file konfigurasi lingkungan
+.env
+
+# Abaikan folder sesi WhatsApp
+auth/
